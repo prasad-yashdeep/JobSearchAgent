@@ -1,0 +1,147 @@
+{
+  "name": "Yashdeep Prasad",
+  "email": "yp2693@nyu.edu",
+  "phone": "+1 (929) 919-8891",
+  "location": "Brooklyn, New York, NY, USA",
+  "target_locations": ["United States"],
+  "linkedin_url": "https://linkedin.com/in/yashdeep18121/",
+  "github_url": "https://github.com/prasad-yashdeep",
+
+  "education": [
+    {
+      "school": "New York University",
+      "degree": "Master's",
+      "field": "Computer Engineering",
+      "gpa": 3.8,
+      "start_date": "August 2024",
+      "end_date": "May 2026"
+    },
+    {
+      "school": "IIIT Delhi",
+      "degree": "Bachelor's",
+      "field": "Computer Science",
+      "gpa": 3.8,
+      "start_date": "August 2018",
+      "end_date": "May 2022"
+    }
+  ],
+  "graduation_date": "May 2026",
+  "degree_level": "Master's",
+  "current_school": "New York University",
+
+  "primary_skills": [
+    "Python",
+    "PyTorch",
+    "TensorFlow",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision",
+    "NLP",
+    "LLMs",
+    "Docker",
+    "AWS"
+  ],
+  "secondary_skills": [
+    "Java",
+    "JavaScript",
+    "React.js",
+    "SQL",
+    "MongoDB",
+    "FastAPI",
+    "CI/CD",
+    "Kubernetes",
+    "Spark",
+    "MLflow",
+    "Go",
+    "C++",
+    "Elasticsearch"
+  ],
+
+  "experience": [
+    {
+      "company": "DeepMind",
+      "role": "Applied AI Developer (Google Summer of Code)",
+      "location": "Remote",
+      "start_date": "June 2025",
+      "end_date": "September 2025",
+      "highlights": [
+        "Benchmarking protocols for Gemma LLM with function calling accuracy",
+        "Advanced clustering techniques for LLM performance improvements",
+        "Multi-modal pipelines integrating computer vision and NLP"
+      ]
+    },
+    {
+      "company": "[redacted]",
+      "role": "AI Engineering Intern",
+      "location": "Fremont, CA, USA",
+      "start_date": "June 2025",
+      "end_date": "August 2025",
+      "highlights": [
+        "[redacted] using Python and C++",
+        "Deep learning chatbot with NLP",
+        "MCP server in Go for API integration with LLMs"
+      ]
+    },
+    {
+      "company": "Reliance Jio Infocomm Limited",
+      "role": "AI Engineer",
+      "location": "Bengaluru, KA, India",
+      "start_date": "November 2022",
+      "end_date": "August 2024",
+      "highlights": [
+        "Scalable data processing pipeline with Cassandra and Spark",
+        "ML model deployment with Python, Airflow, and Kubernetes",
+        "GPT and BERT transformer models integration with MLflow"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "NYU Self Driving (VIP Team)",
+      "role": "ML Algorithm Developer",
+      "highlights": [
+        "JEPA-based pipelines for LiDAR-camera fusion",
+        "Deep learning architectures for autonomous driving",
+        "NVIDIA hardware deployment optimization"
+      ]
+    },
+    {
+      "name": "Adfame",
+      "role": "ML Engineer",
+      "highlights": [
+        "End-to-end ML-Ops pipeline for advertising platform",
+        "LoRA training framework for text-to-video generation",
+        "Ray Train and DeepSpeed for distributed training"
+      ]
+    }
+  ],
+
+  "target_roles": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "ML Engineer",
+    "Software Engineer - AI/ML",
+    "Applied AI Engineer",
+    "Deep Learning Engineer"
+  ],
+  "target_levels": ["new_grad", "entry", "l3"],
+
+  "keywords_to_match": [
+    "artificial intelligence",
+    "machine learning",
+    "deep learning",
+    "NLP",
+    "natural language processing",
+    "computer vision",
+    "LLM",
+    "large language model",
+    "PyTorch",
+    "TensorFlow",
+    "transformer",
+    "neural network",
+    "MLOps",
+    "new grad",
+    "entry level"
+  ]
+}

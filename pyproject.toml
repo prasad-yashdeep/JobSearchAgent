@@ -1,0 +1,32 @@
+[project]
+name = "job-search-agent"
+version = "0.1.0"
+description = "Multi-agent job search system using OpenAI Agents SDK with LinkedIn MCP integration"
+requires-python = ">=3.11"
+dependencies = [
+    "openai-agents>=0.2.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "apscheduler>=3.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[project.scripts]
+job-search = "job_search_agent.main:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/job_search_agent"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
